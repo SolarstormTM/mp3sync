@@ -91,3 +91,9 @@ Unterstützte Endungen: `flac`, `wav`, `aiff`, `aif`, `alac`, `ape`, `wv`, `dsf`
 |---|---|
 | `~/.config/mp3sync.json` | gespeicherte Einstellungen |
 | `~/mp3sync-fehler.log` | Fehlerprotokoll |
+
+## Lizenz
+
+Copyright (C) 2026 Lars
+
+Dieses Programm ist freie Software. Du kannst es unter den Bedingungen der GNU General Public License, Version 3 oder (nach deiner Wahl) jeder späteren Version, weitergeben und/oder verändern. Es wird ohne jede Gewährleistung bereitgestellt. Den vollständigen Text findest du in [LICENSE](LICENSE).
